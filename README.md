@@ -8,6 +8,19 @@ Volunteer: Similar to members, with access to announcements and personal informa
 The system is built to be device-responsive, ensuring easy access for users on any platform. 
 It has been developed by utilizing a custom backend and frontend architecture (MERN stack) hosted on Render.
 
+## My Role
+
+I contributed to this team-based capstone project as part of Team Ascending. My responsibilities included supporting front-end development, testing, documentation, GitHub collaboration, project coordination, and final delivery preparation.
+
+## My Contributions
+
+- Supported responsive UI development for user-facing screens
+- Helped document project features, testing notes, and technical workflows
+- Participated in GitHub-based collaboration and version control
+- Assisted in validating user flows for Admin, Member, and Volunteer roles
+- Supported final project delivery, presentation preparation, and issue tracking
+
+
 ## Project Links:
     Frontend: https://purple-stage-door-productions-gnxl.onrender.com
     Backend: https://purple-stage-door-productions.onrender.com
