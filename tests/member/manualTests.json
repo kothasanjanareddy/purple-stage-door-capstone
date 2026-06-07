@@ -1,0 +1,293 @@
+
+{
+    "view_members_list": {
+      "description": "Display all members stored in database",
+      "steps": [
+        "Navigate to the Members page from header Admin actions > Members after logging in as admin or super-admin",
+        "Check if the list of members is displayed"
+      ],
+      "expected_result": "All members are shown with their image, name and email",
+      "status": "Passed"
+    },
+
+    "view_individual_membersProfile": {
+      "description": "Display individual members profile details in database",
+      "steps": [
+        "Navigate to the Members page from header Admin actions > Members after logging in as admin or super-admin",
+        "Click on 'View' button in specific members card from list"
+      ],
+      "expected_result": "Members Details are shown including Email, Phone, Date of Birth, T-Shirt Size, Additional Information and Consents",
+      "status": "Passed"
+    },
+
+    "add_member": {
+      "description": "Add a new member",
+      "steps": [
+        "Click 'Add Member' button under Members Page",
+        "Fill in the form with valid data where name, email, phone, primary contact, date of birth and Tshirt size are mandatory fields",
+        "Click 'Add' button"
+      ],
+      "expected_result": "New member appears in the list and notification Member Updated Sucessfully displays",
+      "status": "Passed"
+    },
+
+    "add_member_with_existing_email": {
+      "description": "Try adding a new member with an email that already exists in the database",
+      "steps": [
+        "Navigate to the Members page",
+        "Click 'Add Member' button",
+        "Fill in the form with valid data but use an existing email",
+        "Click 'Add' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating the email already exists",
+      "status": "Passed"
+    },
+
+    "add_member_with_invalid_email": {
+      "description": "Try adding a new member with an invalid email format",
+      "steps": [
+        "Navigate to the Members page",
+        "Click 'Add Member' button",
+        "Fill in the form with an invalid email format (e.g., 'abcemail.com')",
+        "Click 'Save' or 'Submit' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating an invalid email format",
+      "status": "Passed"
+    },
+
+    "add_member_with_invalid_phone": {
+      "description": "Add a new member with invalid phone number formats",
+      "steps": [
+        "Click 'Add Member' button",
+        "Fill in the form with valid data but use an invalid phone number format (e.g., '123', 'abcd', '1-4567')",
+        "Click 'Add' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "Add functionality will not be completed, and the user will be shown an appropriate error message for invalid phone number",
+      "status": "Passed"
+    },
+
+    "edit_member": {
+      "description": "Edit an existing member",
+      "steps": [
+        "Navigate to the Members page",
+        "Click 'Edit Details' next to an existing member in Member Profile Details",
+        "Update the member's details (e.g., name, age)",
+        "Click 'Update' button",
+        "Verify that the edited details are updated in the list"
+      ],
+      "expected_result": "Member details are updated successfully",
+      "status": "Passed"
+    },
+
+    "update_member_with_existing_email": {
+      "description": "Try updating a member with an email that already exists in the database",
+      "steps": [
+        "Navigate to the Members page",
+        "Click 'Edit Details' next to an existing member in Member Profile",
+        "Update the email to one that already exists",
+        "Click 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating the email already exists",
+      "status": "Passed"
+    },
+
+    "update_member_with_invalid_email": {
+      "description": "Try updating a member with an invalid email format",
+      "steps": [
+        "Navigate to the Members page",
+        "Click 'Edit Details' next to an existing member in Member Profile",
+        "Update the email with an invalid format (e.g., 'abc@gmailco')",
+        "Click 'Save' or 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating an invalid email format",
+      "status": "Passed"
+    },
+
+    "update_member_with_invalid_phone": {
+      "description": "Try updating an existing member with an invalid phone number",
+      "steps": [
+        "Navigate to the Members page",
+        "Click 'Edit Details' next to an existing member in Member Profile",
+        "Update the phone number to an invalid format (e.g., 'abc123', '000-0000', '12345678')",
+        "Click 'Save' or 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "Update functionality will not be completed, and the user will be shown an appropriate error message for invalid phone number",
+      "status": "Passed"
+    },
+
+    "delete_member": {
+      "description": "Delete an existing member",
+      "steps": [
+          "Navigate to the Members page from Admin Actions>Members",
+          "Click on 'View' button to go to specific members' profile from the list",
+          "Click 'Delete' next to the selected member",
+          "Confirm the deletion when prompted",
+          "Check that the member is no longer listed"
+      ],
+      "expected_result": "Member is removed from the list",
+      "status": "Passed"
+    },
+
+    "export_member_data": {
+      "description": "Export the list of all members stored in database",
+      "steps": [
+          "Navigate to the Members page from AdminActions > Members",
+          "Click on 'Export Data' button which displays a success notification and excel sheet is downloaded to local machine",
+          "The excel sheet includes Name, Email, Phone, Date of Birth, Primary Contact, Date Joined, Tshirt size"
+      ],
+      "expected_result": "Excel Spreadsheet Available in Downloads Folder",
+      "status": "Passed"
+    },
+
+    "search_member": {
+      "description": "Find a Member by inputting name or email in search textbox",
+      "steps": [
+          "Navigate to the Members page from AdminActions>Members",
+          "Input name or email of Member in search textbox",
+          "The system automatically filters the members and display the specific ones based on search fields"
+      ],
+      "expected_result": "The member is displayed or No members Found message is displayed based on search keyword",
+      "status": "Passed"
+    },
+
+  "_comment": { 
+    "Tests below are for member profile management": 
+    "members performing actions on their own profile"
+  },
+
+  "view_own_profile": {
+    "description": "Member views their own profile",
+    "steps": [
+      "Sign in as a member",
+      "Click on 'My STAR Profile' or navigate to profile page"
+    ],
+    "expected_result": "Member profile details show correctly including Email, Phone, Date of Birth, Membership Status, and Additional Information",
+    "status": "Passed",
+    "uc_reference": "UC10"
+  },
+
+  "access_profile_database_offline": {
+    "description": "Access profile while system database is offline",
+    "steps": [
+      "Sign in as member",
+      "Click 'My STAR Profile'"
+    ],
+    "expected_result": "Error message displayed: 'No Member Found' or 'Service temporarily unavailable'",
+    "status": "Passed",
+    "uc_reference": "UC10"
+  },
+
+  "update_own_profile_success": {
+    "description": "Member updates their own profile successfully",
+    "steps": [
+      "Sign in as member",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Update any valid field (e.g., phone number)",
+      "Click 'Update'"
+    ],
+    "expected_result": "Profile updated successfully and notification displayed",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_profile_no_record": {
+    "description": "Attempt to update profile that does not exist",
+    "steps": [
+      "Sign in as member with no profile",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'"
+    ],
+    "expected_result": "System displays error: 'Member not found'",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_profile_empty_required_fields": {
+    "description": "Attempt to update profile leaving required fields empty",
+    "steps": [
+      "Sign in as member",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Clear required fields like 'Name' or 'Phone'",
+      "Click 'Update'"
+    ],
+    "expected_result": "Update is blocked and error message displayed for missing required fields",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_profile_invalid_email_or_phone": {
+    "description": "Attempt to update profile with invalid email or phone",
+    "steps": [
+      "Sign in as member",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Enter invalid email (e.g., 'userexample.com') or invalid phone (e.g., 'abcd1234')",
+      "Click 'Update'"
+    ],
+    "expected_result": "Update is blocked, showing 'Invalid email' or 'Invalid phone number'",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_profile_duplicate_email": {
+    "description": "Attempt to update profile using an email already used by another account",
+    "steps": [
+      "Sign in as member",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Enter an email that exists for another member",
+      "Click 'Update'"
+    ],
+    "expected_result": "Update is blocked and error message displayed: 'Email already in use'",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_consents": {
+    "description": "Member updates their consent preferences",
+    "steps": [
+      "Sign in as member",
+      "Navigate to My STAR Profile",
+      "Change consent options (e.g., monthly newsletter, photo/video waiver)",
+      "Click 'Update'"
+    ],
+    "expected_result": "Consents updated successfully and notification displayed",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+  
+  "member_add_attendance": {
+    "description": "Member signs in, navigates to their profile, and adds an attendance record by checking in and checking out for an event.",
+    "steps": [
+      "Open the application in a browser and navigate to the Sign In page.",
+      "Enter email as 'web1@email.com' and password as 'web123'.",
+      "Click on the 'Sign In' button.",
+      "Verify that the member dashboard or profile page loads successfully.",
+      "From the profile page, locate and click the 'View and Add Attendance' button.",
+      "Confirm navigation to the 'Event Attendance' form page.",
+      "From the event dropdown, select an existing event (e.g., 'Community Workshop' or any listed event).",
+      "In the description box, optionally add notes such as 'Participating in volunteer training'.",
+      "Click on the 'Check In' button.",
+      "Verify that a success message 'Checked in successfully!' appears.",
+      "Wait a few seconds and click on the 'Check Out' button.",
+      "Verify that a success message 'Checked out successfully!' appears.",
+      "Scroll to the 'My Attendance History' table and confirm that the newly added record appears with the correct event title and timestamps for check-in and check-out.",
+      "Click on the 'Back' button to return to the Member Profile page."
+    ],
+    "expected_result": "Member is able to successfully check in and check out for a selected event, and the new attendance record appears in the attendance history table.",
+    "status": "Passed"
+  }
+
+
+  
+
+}
+

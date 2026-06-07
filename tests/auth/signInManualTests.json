@@ -1,0 +1,88 @@
+{
+    "sign_in_super-admin": {
+      "description": "Sign in to the system with email and password",
+      "steps": [
+        "Navigate to the Sign In page from header",
+        "Or try accessing Manage Roles",
+        "User is displayed with Sign In page",
+        "Input valid email and password",
+        "Click on Sign In button",
+        "User can view the Manage Roles > Admins, Members, Volunteers and perform all actions under Admin Actions"
+      ],
+      "expected_result": "Any action can be performed under Manage Roles",
+      "status": "Passed"
+    },
+
+    "sign_in_admin": {
+      "description": "Sign in to the system with email and password",
+      "steps": [
+        "Navigate to the Sign In page from header",
+        "User is displayed with Sign In page",
+        "Input valid email and password",
+        "Click on Sign In button",
+        "User can view the Manage Roles > Members, Volunteers and perform all actions under Admin Actions"
+      ],
+      "expected_result": "Any action can be performed under Manage Roles",
+      "status": "Passed"
+    },
+
+    "sign_in_member": {
+      "description": "Sign in to the system with email and password",
+      "steps": [
+        "Navigate to the Sign In page from header",
+        "User is displayed with Sign In page",
+        "Input valid email and password",
+        "Click on Sign In button",
+        "User can view their specific actions - eg. Viewing their profile"
+      ],
+      "expected_result": "Any action can be performed under Member specific actions",
+      "status": "Passed"
+    },
+
+    "sign_in_volunteer": {
+      "description": "Sign in to the system with email and password",
+      "steps": [
+        "Navigate to the Sign In page from header",
+        "User is displayed with Sign In page",
+        "Input valid email and password",
+        "Click on Sign In button",
+        "User can view their specific actions - eg. Viewing their profile"
+      ],
+      "expected_result": "Any action can be performed under volunteer specific actions",
+      "status": "Passed"
+    },
+
+    "reset_password": {
+    "description": "Reset the account password using the 'Forgot Password' flow",
+    "steps": [
+      "Navigate to the Sign In page",
+      "Click on 'Forgot Password'",
+      "Input registered email address",
+      "Enter date of birth",
+      "Enter new password",
+      "Confirm new password",
+      "Submit the form",
+      "System displays a success message: 'Password reset successful, you can log in'",
+      "Navigate back to Sign In page manually",
+      "Sign in with the new password"
+    ],
+    "expected_result": "User sees confirmation message and is able to log in with the new password",
+    "status": "Passed"
+  },
+
+  "reset_password_wrong_verification": {
+    "description": "Reset the account password using the 'Forgot Password' flow but inputted wrong email or dob",
+    "steps": [
+      "Navigate to the Sign In page",
+      "Click on 'Forgot Password'",
+      "Input wrong email address",
+      "or Enter wrong date of birth",
+      "Enter new password",
+      "Confirm new password",
+      "Submit the form",
+      "System displays an error message: 'Invalid Credentials/verification unsuccessful/something went wrong/user does not exist'"
+    ],
+    "expected_result": "User sees error message and is unable to set the new password",
+    "status": "Passed"
+  }
+}

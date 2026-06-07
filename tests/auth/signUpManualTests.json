@@ -1,0 +1,39 @@
+{
+  "sign_up_member": {
+    "description": "Register a new member account through the Sign-Up process",
+    "steps": [
+      "Navigate to the Sign Up page from the header or Sign In page",
+      "Verify that the 'Choose Your Registration Type' screen is displayed",
+      "Click on 'Register as Member' button",
+      "Ensure the Member Registration Form page is displayed",
+      "Enter all required member details such as name, email, password, phone, primary contact, date of birth, t-shirt size, and emergency contact information",
+      "Click on the Submit button to complete registration",
+      "Verify that the system redirects or confirms 'Member details added successfully!'",
+      "Navigate to the Sign In page",
+      "Enter the same email and password used during registration",
+      "Click on Sign In button",
+      "Confirm that user is successfully signed in and redirected to the Member dashboard or home page"
+    ],
+    "expected_result": "Member registration and sign-in should complete successfully with confirmation message or dashboard access",
+    "status": "Passed"
+  },
+
+  "sign_up_volunteer": {
+    "description": "Register a new volunteer account through the Sign-Up process",
+    "steps": [
+      "Navigate to the Sign Up page from the header or Sign In page",
+      "Verify that the 'Choose Your Registration Type' screen is displayed",
+      "Click on 'Register as Volunteer' button",
+      "Ensure the Volunteer Registration Form page is displayed",
+      "Enter all required volunteer details such as name, email, password, phone, primary contact, date of birth, t-shirt size, and any additional information field",
+      "Click on the Submit button to complete registration",
+      "Verify that the system redirects or confirms 'Volunteer details added successfully!'",
+      "Navigate to the Sign In page",
+      "Enter the same email and password used during registration",
+      "Click on Sign In button",
+      "Confirm that user is successfully signed in and redirected to the Volunteer dashboard or home page"
+    ],
+    "expected_result": "Volunteer registration and sign-in should complete successfully with confirmation message or dashboard access",
+    "status": "Passed"
+  }
+}

@@ -1,0 +1,224 @@
+/*CSS for Volunteer Part*/
+
+/* Style for search box */
+.input-wrapper{
+    display: flex;
+    align-items: center;
+}
+
+.search-box {
+    padding: 8px;
+    margin-top: 10px;
+    width: 60%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.search-icon {
+    font-size: 32px;
+    padding-top: 10px;
+    color: #8700B8;
+}
+
+/*for admin list, role color*/
+.role {
+    color: #8700B8 !important;
+}
+
+.form-label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: #333;
+}
+
+
+/* Adjust search box for smaller screens */
+@media (max-width: 768px) {
+    .search-box {
+        width: 80%; /* Make it take more space on small screens */
+    }
+
+    .button-wrapper {
+        flex-direction: column; /* Stack buttons on small screens */
+        align-items: center;
+        width: 100%;
+        gap: 0px;
+    }
+
+    .purple-btn {
+        width: 100%; /* Increase width for mobile screens */
+        font-size: 13px; /* Increase font size for readability */
+        margin-right: 0px;
+    }
+
+    .box-card {
+        padding: 10px; /* Reduce padding for smaller screens */
+    }
+
+    .user-info {
+        flex-direction: column; /* Stack image and details on mobile */
+        align-items: center; /* Center-align content */
+        text-align: center;
+    }
+
+    .user-img {
+        width: 100px; /* Reduce image size on mobile */
+        height: 100px;
+    }
+
+    .user-details {
+        align-items: center; /* Center text on mobile */
+    }
+
+    .view-button-custom-width{
+        width: 90%;
+    }
+
+    /*Edit Details*/
+    .button-wrapper-link {
+        width: 100%
+    }
+
+    .card-action {
+        justify-content: center; /* Center align the button on mobile */
+        padding-right: 0; /* Remove right padding */
+    }
+
+    /* Reduced padding for box-card on mobile */
+    .box-card {
+        padding: 10px; /* Reduce padding for smaller screens */
+    }
+
+    .purple-btn, .btn-form {
+        width: 100% !important; /* Force buttons to take full width */
+    }
+
+    .button-group{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+/* Style for purple buttons */
+.purple-btn {
+    background-color: #8700B8;
+    color: white;
+    margin-right: 10px; /* Space between buttons */
+    text-transform: none;
+    font-size: medium;
+    text-align: center;
+    width: 40%; /* Default width */
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.purple-btn:hover {
+    background-color: #ffffff ; /* Darker purple on hover */
+    color: #9125b8;
+    border: #9125b8 2px solid;
+}
+
+/* Button wrapper for stacking buttons */
+.button-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center; /* Center buttons on mobile */
+}
+
+.button-wrapper-link {
+    width: 50%
+}
+
+/*Box Cards*/
+.box-card {
+    border: 1px solid #ccc;  /* Add border to make it box-like */
+    border-radius: 8px;  /* Rounded corners for the card */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Light shadow for box effect */
+    background-color: #EBEBEB;  /* Background color for the card */
+}
+
+.card-action {
+    display: flex;
+    justify-content: flex-end; /* Aligns button to the right */
+    padding-right: 15px;
+}
+
+.card-title {
+    font-size: 20px;  /* Increase font size for the title */
+    font-weight: bold;  /* Make the title bold */
+}
+
+.card-content p {
+    font-size: 18px;
+    color: #555;
+}
+
+.card-header {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-weight: bold;
+    color: #9125b8;
+    padding-right: 20px;
+    font-size: 20px;
+}
+
+.view-button-custom-width {
+    width: 30%;
+}
+
+/*User info card*/
+.user-info {
+    display: flex; /* Arrange items in a row */
+    align-items: center; /* Align image and text vertically */
+    gap: 20px; /* Space between image and text */
+}
+
+.user-img {
+    width: 150px; /* Set image width */
+    height: 100px; /* Set image height */
+    border-radius: 10px; /* Make it circular */
+    object-fit: cover; /* Crop image properly */
+    border: 1px solid black;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+}
+
+/* Profile Top Container */
+.profile-top {
+    display: flex; /* Flexbox to align items horizontally */
+    justify-content: space-between; /* Ensure space between image and buttons */
+    align-items: center; /* Vertically align items */
+    width: 100%; /* Take up full width of the container */
+}
+
+/*Add edit button*/
+.btn-form{
+    background-color: #8700B8;
+    color: white;
+    margin-right: 10px; /* Space between buttons */
+    text-transform: none;
+    font-size: medium;
+    text-align: center;
+    width: 20%; /* Default width */
+    font-weight: bold;
+    border-radius: 20px;
+}
+.btn-form:hover{
+    background-color: #ffffff ; /* Darker purple on hover */
+    color: #9125b8;
+    border: #9125b8 2px solid;
+}
+
+.update-consent-btn {
+  padding: 0 16px; /* top/bottom 0, left/right 16px */
+  height: 36px;    /* same as other buttons */
+  font-size: 16px; /* same as other buttons */
+}

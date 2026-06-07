@@ -1,0 +1,373 @@
+
+{
+    "admin-view_volunteers_list": {
+      "description": "Display all volunteers stored in database",
+      "steps": [
+        "Navigate to the Volunteers page from header Manage Roles > Volunteers",
+        "Check if the list of volunteers is displayed"
+      ],
+      "expected_result": "All volunteers are shown with their image, name and email",
+      "status": "Passed"
+    },
+
+    "admin-view_individual_volunteerProfile": {
+      "description": "Display individual volunteers profile details in database",
+      "steps": [
+        "Navigate to the Volunteers page from header Manage Roles > Volunteers",
+        "Click on 'View' button in specific volunteers card from list"
+      ],
+      "expected_result": "Volunteer Details are shown including Email, Phone, Date of Birth, T-Shirt Size, Additional Information and Consents",
+      "status": "Passed"
+    },
+
+    "admin-add_volunteer": {
+      "description": "Add a new volunteer",
+      "steps": [
+        "Click 'Add Volunteer' button under Volunteers Page",
+        "Fill in the form with valid data where name, email, phone, primary contact, date of birth and Tshirt size are mandatory fields",
+        "Click 'Add' button"
+      ],
+      "expected_result": "New volunteer appears in the list and notification Volunteer Updated Sucessfully displays",
+      "status": "Passed"
+    },
+
+    "admin-add_volunteer_with_existing_email": {
+      "description": "Try adding a new volunteer with an email that already exists in the database",
+      "steps": [
+        "Navigate to the Volunteers page",
+        "Click 'Add Volunteer' button",
+        "Fill in the form with valid data but use an existing email",
+        "Click 'Add' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating the email already exists",
+      "status": "Passed"
+    },
+
+    "admin-add_volunteer_with_invalid_email": {
+      "description": "Try adding a new volunteer with an invalid email format",
+      "steps": [
+        "Navigate to the Volunteers page",
+        "Click 'Add Volunteer' button",
+        "Fill in the form with an invalid email format (e.g., 'abcemail.com')",
+        "Click 'Save' or 'Submit' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating an invalid email format",
+      "status": "Passed"
+    },
+
+    "admin-add_volunteer_with_invalid_phone": {
+      "description": "Add a new volunteer with invalid phone number formats",
+      "steps": [
+        "Click 'Add Volunteer' button",
+        "Fill in the form with valid data but use an invalid phone number format (e.g., '123', 'abcd', '1-4567')",
+        "Click 'Add' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "Add functionality will not be completed, and the user will be shown an appropriate error message for invalid phone number",
+      "status": "Passed"
+    },
+
+    "admin-edit_volunteer": {
+      "description": "Edit an existing volunteer",
+      "steps": [
+        "Navigate to the Volunteers page",
+        "Click 'Edit Details' next to an existing volunteer in Volunteer Profile Details",
+        "Update the volunteer's details (e.g., name, age)",
+        "Click 'Update' button",
+        "Verify that the edited details are updated in the list"
+      ],
+      "expected_result": "Volunteer details are updated successfully",
+      "status": "Passed"
+    },
+
+    "admin-update_volunteer_with_existing_email": {
+      "description": "Try updating a volunteer with an email that already exists in the database",
+      "steps": [
+        "Navigate to the Volunteers page",
+        "Click 'Edit Details' next to an existing volunteer in Volunteer Profile",
+        "Update the email to one that already exists",
+        "Click 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating the email already exists",
+      "status": "Passed"
+    },
+
+    "admin-update_volunteer_with_invalid_email": {
+      "description": "Try updating a volunteer with an invalid email format",
+      "steps": [
+        "Navigate to the Volunteers page",
+        "Click 'Edit Details' next to an existing volunteer in Volunteer Profile",
+        "Update the email with an invalid format (e.g., 'abc@gmailco')",
+        "Click 'Save' or 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating an invalid email format",
+      "status": "Passed"
+    },
+
+    "admin-update_volunteer_with_invalid_phone": {
+      "description": "Try updating an existing volunteer with an invalid phone number",
+      "steps": [
+        "Navigate to the Volunteers page",
+        "Click 'Edit Details' next to an existing volunteer in Volunteer Profile",
+        "Update the phone number to an invalid format (e.g., 'abc123', '000-0000', '12345678')",
+        "Click 'Save' or 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "Update functionality will not be completed, and the user will be shown an appropriate error message for invalid phone number",
+      "status": "Passed"
+    },
+
+    "admin-delete_volunteer": {
+      "description": "Delete an existing volunteer",
+      "steps": [
+          "Navigate to the Volunteers page from ManageRoles>Volunteers",
+          "Click on 'View' button to go to specific volunteers' profile from the list",
+          "Click 'Delete' next to the selected volunteer",
+          "Confirm the deletion when prompted",
+          "Check that the volunteer is no longer listed"
+      ],
+      "expected_result": "Volunteer is removed from the list",
+      "status": "Passed"
+    },
+
+    "admin-export_volunteer_data": {
+      "description": "Export the list of all volunteers stored in database",
+      "steps": [
+          "Navigate to the Volunteers page from ManageRoles>Volunteers",
+          "Click on 'Export Data' button which displays a success notification and excel sheet is downloaded to local machine",
+          "The excel sheet includes Name, Email, Phone, Date of Birth, Primary Contact, Date Joined, Tshirt size"
+      ],
+      "expected_result": "Excel Spreadsheet Available in Downloads Folder",
+      "status": "Passed"
+    },
+
+    "admin-search_volunteer": {
+      "description": "Find a Volunteer by inputting name or email in search textbox",
+      "steps": [
+          "Navigate to the Volunteers page from ManageRoles>Volunteers",
+          "Input name or email of Volunteer in search textbox",
+          "The system automatically filters the volunteers and display the specific ones based on search fields"
+      ],
+      "expected_result": "The volunteer is displayed or No Volunteers Found message is displayed based on search keyword",
+      "status": "Passed"
+    },
+
+    
+    
+    
+    "_comment": { 
+      "Tests below are for volunteer profile management":
+      "volunteers performing actions on their own profile"
+    },
+
+    
+  "view_own_profile": {
+    "description": "Volunteer views their own profile",
+    "steps": [
+      "Sign in as a volunteer",
+      "Click on 'My STAR Profile' or navigate to profile page"
+    ],
+    "expected_result": "Volunteer profile details show correctly including Email, Phone, Date of Birth, T-Shirt Size, Additional Information, and Consents",
+    "status": "Passed",
+    "uc_reference": "UC10"
+  },
+
+  
+
+  "access_profile_database_offline": {
+    "description": "Access profile while system database is offline",
+    "steps": [
+      "Sign in as volunteer",
+      "Click 'My STAR Profile'"
+    ],
+    "expected_result": "Error message displayed: 'No Volunteer Found'",
+    "status": "Passed",
+    "uc_reference": "UC10"
+  },
+
+  "update_own_profile_success": {
+    "description": "Volunteer updates their own profile successfully",
+    "steps": [
+      "Sign in as volunteer",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Update any valid field (e.g., phone number)",
+      "Click 'Update'"
+    ],
+    "expected_result": "Profile updated successfully and notification displayed",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_profile_no_record": {
+    "description": "Attempt to update profile that does not exist",
+    "steps": [
+      "Sign in as a volunteer with no profile",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'"
+    ],
+    "expected_result": "System displays error: 'Volunteer not found'",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_profile_empty_required_fields": {
+    "description": "Attempt to update profile leaving required fields empty",
+    "steps": [
+      "Sign in as volunteer",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Clear required fields like 'Name' or 'Phone'",
+      "Click 'Update'"
+    ],
+    "expected_result": "Update is blocked and error message displayed for missing required fields",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_profile_invalid_email_or_phone": {
+    "description": "Attempt to update profile with invalid email or phone",
+    "steps": [
+      "Sign in as volunteer",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Enter invalid email (e.g., 'userexample.com') or invalid phone (e.g., 'abcd1234')",
+      "Click 'Update'"
+    ],
+    "expected_result": "Update is blocked, showing 'Invalid email' or 'Invalid phone number'",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_profile_duplicate_email": {
+    "description": "Attempt to update profile using an email already used by another account",
+    "steps": [
+      "Sign in as volunteer",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Enter an email that exists for another volunteer",
+      "Click 'Update'"
+    ],
+    "expected_result": "Update is blocked and error message displayed: 'Email already in use'",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_consents": {
+    "description": "Volunteer updates their consent preferences",
+    "steps": [
+      "Sign in as volunteer",
+      "Navigate to My STAR Profile",
+      "Change consent options (e.g., monthly newsletter, photo/video waiver)",
+      "Click 'Update'"
+    ],
+    "expected_result": "Consents updated successfully and notification displayed",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+  
+  "volunteer_add_attendance": {
+    "description": "Volunteer signs in and records attendance for an event",
+    "steps": [
+      "Navigate to the Sign In page from the header or by accessing a protected route",
+      "Input volunteer credentials: email 'volunteer1@email.com' and password 'vol123'",
+      "Click on 'Sign In' button",
+      "After successful login, user is redirected to their Volunteer Profile page",
+      "Click on 'Add and View Attendance' button on the profile",
+      "User is redirected to the Attendance Form page",
+      "From the dropdown, select a valid event from the list",
+      "Optionally, enter any notes or additional info in the description field",
+      "Click on 'Check In' button",
+      "A success message 'Checked in successfully!' is displayed",
+      "Click on 'Check Out' button",
+      "A success message 'Checked out successfully!' is displayed",
+      "Verify that a new attendance record is added in the attendance history table with the selected event name, check-in time, and check-out time"
+    ],
+    "expected_result": "Volunteer successfully checks in and checks out for a selected event, and the record appears in the attendance history table.",
+    "status": "Passed"
+  
+  },
+  
+  "volunteer_add_delete_hours": {
+    "description": "Volunteer signs in, adds volunteer hours for an event, and deletes them from their profile",
+    "steps": [
+      "Navigate to the Sign In page",
+      "Enter volunteer credentials: email 'volunteer1@email.com' and password 'vol123'",
+      "Click on 'Sign In' button",
+      "After successful login, user is redirected to their Volunteer Profile page",
+      "Scroll down to the 'Volunteer Hours' section",
+      "From the dropdown, select an event title under 'Select an Event'",
+      "In the input box, enter the number of hours (e.g., 5)",
+      "Click on 'Add Hours' button",
+      "Verify that a toast message 'Volunteer hours added successfully!' appears",
+      "Confirm that the new record is displayed in the Volunteer Hours table with the Event, Hours, and Date Added",
+      "Click the red 'Delete' button beside the newly added record",
+      "Confirm the delete action when prompted",
+      "Verify that a toast message 'Entry deleted successfully' appears and the record is removed from the table"
+    ],
+    "expected_result": "Volunteer can successfully add and delete their own volunteer hours, with the hours table updating dynamically after each action.",
+    "status": "Passed"
+  },
+
+
+  "volunteer-view_signupQuestionnaire_form": {
+    "description": "Volunteer views the sign up questionnaire form embedded on the Add Form page in the form of button",
+    "steps": [
+      "Navigate to the 'Join Us' section from the homepage or header navigation",
+      "Register as Volunteer",
+      "Navigates to Add Volunteer page, Scroll down to the embedded volunteer sign-up Google Form button",
+      "Verify that the Google Form loads and displays correctly"
+    ],
+    "expected_result": "The embedded Google Form is visible via link from the page and volunteer can fill it out directly.",
+    "status": "Passed",
+    "uc_reference": "UC19"
+  },
+
+  "volunteer-checkbox_mandatory_before_submission": {
+    "description": "Volunteer cannot navigate or submit without agreeing fillout form checkbox",
+    "steps": [
+      "Navigate to the 'Join Us' section from the homepage or header navigation",
+      "Register as Volunteer",
+      "Navigates to Add Volunteer page, Scroll down to the embedded volunteer sign-up Google Form button",
+      "Verify that the Google Form loads and displays correctly",
+      "Try to click 'Submit' or proceed without checking the required consent checkbox",
+      "Observe the system behavior"
+    ],
+    "expected_result": "System prevents navigation or submission and displays an error message such as 'Please agree to the terms and conditions before continuing'.",
+    "status": "Passed",
+    "uc_reference": "UC19"
+  },
+
+  "volunteer-view_booking_form_under_profile": {
+    "description": "Volunteer views the Volunteer Time Slot Booking Form from their profile",
+    "steps": [
+      "Sign in as a volunteer",
+      "Navigate to 'My STAR Profile' from the navigation bar or dashboard",
+      "Scroll to the section labeled 'Pick Volunteering Time Slots'",
+      "Click on 'Open Form' button if available"
+    ],
+    "expected_result": "Volunteer is able to see the embedded Google Form for time slot booking via button.",
+    "status": "Passed",
+    "uc_reference": "UC16"
+  },
+
+
+  "volunteer_view_booking_form_unavailable": {
+    "description": "Volunteer attempts to access booking form when no form link is configured",
+    "steps": [
+      "Sign in as a volunteer",
+      "Navigate to 'My STAR Profile'",
+      "Scroll to 'Volunteer Time Slot Booking Form' section"
+    ],
+    "expected_result": "A message 'No booking form available' is displayed instead of the embedded form.",
+    "status": "Passed",
+    "uc_reference": "UC16"
+  }
+}
+    
+    
+  

@@ -1,0 +1,76 @@
+.footer {
+  padding: 20px 0 0 0;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;   /* align logo + text vertically */
+  gap: 12px;             /* space between logo and text */
+  color: white;          /* footer text color */
+}
+
+.footer-left .logo-circle {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.footer-text {
+  display: flex;
+  flex-direction: column; /* stack name + description vertically */
+}
+
+.company-name {
+  margin: 0;
+  font-weight: bold;
+}
+
+.company-desc {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  max-width: 50%;
+}
+
+.company-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.company-desc {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer-right {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.footer-link:hover {
+  opacity: 0.8;
+}
+
+.footer-bottom {
+  margin-top: 15px;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 0.8rem;
+}

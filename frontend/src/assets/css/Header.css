@@ -1,0 +1,632 @@
+/*CSS styles for header*/
+.header-top {
+  display: flex;
+  align-items: center;      /* vertical alignment */
+  padding-left: 20px;
+  padding-top: 30px;
+  padding-bottom: 10px;
+  padding-right: 20px;
+}
+
+.logo-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;       /* spacing between logo and heading */
+}
+
+.heading-text {
+  margin: 0;                /* remove default h6 margin */
+  color: #8700B8;           /* purple */
+}
+
+/* Push ONLY "My Profile" to the right */
+.profile-link {
+  margin-left: auto;
+  margin-top:10px;
+}
+
+.heading {
+  padding-bottom: 20px;
+  font-size: 18px;
+  text-align: left;
+  padding-left: 20px;
+  padding-top: 20px;
+}
+
+/* Styling for the container with a bottom shadow */
+.header {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.147);
+  padding-bottom: 10px;
+  padding-right: 20px;
+}
+
+
+/* Navigation links container */
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+/* Style for each link */
+.nav-link {
+    color: black;
+    font-weight: 550;
+    text-decoration: none;
+    padding: 20px;
+    transition: all 0.3s ease;
+    font-size: 17px;
+    padding-right: 50px;
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+}
+
+/* Enhanced nav link styling (applies dropdown-like styling to regular nav links) */
+.enhanced-nav-link {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-right: 10px;
+    padding: 12px 16px !important;
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+}
+
+.enhanced-nav-link:hover {
+    background-color: #f5f5f5;
+    color: #8700B8 !important;
+    text-decoration: none !important;
+    box-shadow: 0 4px 8px rgba(135, 0, 184, 0.2);
+    transform: translateY(-2px);
+    border-color: #8700B8;
+}
+
+.enhanced-nav-link i.left {
+    margin-right: 8px;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.enhanced-nav-link:hover i.left {
+    color: #8700B8;
+    transform: scale(1.1);
+}
+  
+/* Hover effect for links */
+.nav-link:hover {
+    color: #8700B8; /* Change color on hover */
+    text-decoration: underline;
+}
+
+/* Enhanced hover effects for custom dropdowns */
+.nav-link.custom-dropdown:hover {
+    color: #8700B8;
+    background-color: rgba(135, 0, 184, 0.1);
+    border-radius: 4px;
+    padding: 20px 12px;
+    text-decoration: none;
+}
+
+/* Dropdown container positioning */
+.dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+
+/* Multi-level Dropdown Styles */
+.custom-dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 240px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    border-radius: 8px;
+    padding: 8px 0;
+    list-style: none;
+    margin: 0;
+    border: 1px solid #e0e0e0;
+    animation: dropdownFadeIn 0.2s ease-in;
+}
+
+@keyframes dropdownFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.custom-dropdown-content li {
+    margin: 0;
+    padding: 0;
+}
+
+.custom-dropdown-content .dropdown-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    color: #333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-radius: 0;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.custom-dropdown-content .dropdown-link:hover {
+    background-color: #f5f5f5;
+    color: #8700B8;
+    padding-left: 20px;
+    text-decoration: none;
+}
+
+.custom-dropdown-content .dropdown-link i.left {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.custom-dropdown-content .dropdown-link i.right {
+    margin-left: auto;
+    font-size: 18px;
+}
+
+/* Nested Dropdown Styles */
+.nested-dropdown-item {
+    position: relative;
+}
+
+.nested-trigger {
+    cursor: pointer;
+}
+
+.nested-dropdown-content {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1001;
+    border-radius: 8px;
+    padding: 8px 0;
+    list-style: none;
+    margin: 0;
+    border: 1px solid #e0e0e0;
+    animation: nestedDropdownFadeIn 0.2s ease-in;
+    margin-left: 2px;
+    border-left: 3px solid #8700B8;
+}
+
+@keyframes nestedDropdownFadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.nested-dropdown-content .nested-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    color: #333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.nested-dropdown-content .nested-link:hover {
+    background-color: #f0f8ff;
+    color: #8700B8;
+    padding-left: 20px;
+    text-decoration: none;
+}
+
+.nested-dropdown-content .nested-link i.left {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+/* Divider for dropdown items */
+.custom-dropdown-content li:not(:last-child) {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.nested-dropdown-content li:not(:last-child) {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Active state for nested items */
+.nested-dropdown-item.active .nested-trigger {
+    background-color: #f5f5f5;
+    color: #8700B8;
+}
+
+/* Smooth transitions */
+.custom-dropdown-content,
+.nested-dropdown-content {
+    transition: all 0.2s ease;
+}
+
+/* Auth buttons styling */
+.auth-buttons {
+    display: inline-block;
+    margin-left: auto;
+}
+
+.btn-auth:hover {
+    color: purple !important;
+    background-color: white !important;
+    border: solid 1px purple;
+}
+
+.auth-btn {
+    margin: 0 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #333;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.auth-btn:hover {
+    background-color: #555;
+}
+
+/*For Home Paragraph*/
+.home-para{
+    font-size: 18px; /* Slightly larger for better readability */
+    line-height: 1.8; /* More space between lines */
+    color: #444; /* Dark gray for a softer contrast */
+    font-weight: 400;
+    text-align: justify; /* Makes text look neater */
+    margin-bottom: 15px;
+    padding: 20px;
+    padding-left: 250px;
+    padding-right: 250px;
+}
+
+/* Dropdown arrow styling */
+.custom-dropdown .material-icons {
+    font-size: 18px;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.custom-dropdown:hover .material-icons {
+    transform: rotate(180deg);
+}
+
+/* Legacy dropdown styles (keeping for backward compatibility) */
+.dropdown-content {
+    position: absolute;
+    z-index: 1;
+    padding: 0;
+    color: #8700B8;
+}
+
+.dropdown-link {
+    color: #8700B8 !important;
+    text-decoration: none;
+    padding: 8px 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .dropdown-container {
+        width: 100%;
+    }
+    
+    .custom-dropdown-content {
+        position: relative;
+        box-shadow: none;
+        border: none;
+        background-color: #f9f9f9;
+        border-radius: 0;
+        margin-top: 5px;
+    }
+    
+    .nested-dropdown-content {
+        position: relative;
+        left: 0;
+        margin-left: 20px;
+        border-left: 2px solid #8700B8;
+        background-color: #f0f8ff;
+    }
+}
+
+/* Adjust for mobile screens */
+@media (max-width: 768px) {
+    /* Center the nav links on small screens */
+    .nav-links {
+        text-align: center;
+        flex-direction: column;
+    }
+  
+    /* Adjust the heading for small screens */
+    .heading {
+        font-size: 16px;
+        padding-left: 0;
+        text-align: center;
+    }
+  
+    /* Make nav-links more compact and stack vertically */
+    .nav-link {
+        padding: 15px 20px;
+        font-size: 16px;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .dropdown-container {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+  
+    /* Mobile dropdown adjustments */
+    .custom-dropdown-content {
+        position: relative;
+        width: 100%;
+        box-shadow: none;
+        border: 1px solid #e0e0e0;
+        border-radius: 4px;
+        margin-top: 5px;
+        background-color: #f9f9f9;
+    }
+    
+    .nested-dropdown-content {
+        position: relative;
+        left: 0;
+        width: 100%;
+        margin-left: 15px;
+        margin-top: 5px;
+        background-color: #f0f8ff;
+    }
+  
+    /* Adjust dropdown links on mobile */
+    .custom-dropdown-content .dropdown-link,
+    .nested-dropdown-content .nested-link {
+        padding: 15px 20px;
+        font-size: 16px;
+    }
+  
+    /* Reduce the gap on smaller screens for a cleaner layout */
+    .container {
+        padding: 10px;
+    }
+    
+    .home-para {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    
+    .auth-buttons {
+        width: 100%;
+        text-align: center;
+        margin-top: 15px;
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .heading {
+        font-size: 14px;
+        padding: 15px 10px;
+    }
+    
+    .nav-link {
+        font-size: 15px;
+        padding: 12px 15px;
+    }
+    
+    .custom-dropdown-content .dropdown-link {
+        padding: 12px 15px;
+        font-size: 15px;
+    }
+    
+    .nested-dropdown-content .nested-link {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}/* Add this to your existing Header.css file */
+
+/* Multi-level Dropdown Styles */
+.admin-dropdown-container {
+  position: relative;
+  display: inline-block;
+}
+
+.custom-dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 220px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  border-radius: 8px;
+  padding: 8px 0;
+  list-style: none;
+  margin: 0;
+  border: 1px solid #e0e0e0;
+  animation: dropdownFadeIn 0.2s ease-in;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.custom-dropdown-content li {
+  margin: 0;
+  padding: 0;
+}
+
+.custom-dropdown-content .dropdown-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border-radius: 0;
+}
+
+.custom-dropdown-content .dropdown-link:hover {
+  background-color: #f5f5f5;
+  color: #8700B8;
+  padding-left: 20px;
+}
+
+.custom-dropdown-content .dropdown-link i.left {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.custom-dropdown-content .dropdown-link i.right {
+  margin-left: auto;
+  font-size: 18px;
+}
+
+/* Nested Dropdown Styles */
+.nested-dropdown-item {
+  position: relative;
+}
+
+.nested-trigger {
+  cursor: pointer;
+}
+
+.nested-dropdown-content {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: white;
+  min-width: 200px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1001;
+  border-radius: 8px;
+  padding: 8px 0;
+  list-style: none;
+  margin: 0;
+  border: 1px solid #e0e0e0;
+  animation: nestedDropdownFadeIn 0.2s ease-in;
+}
+
+@keyframes nestedDropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.nested-dropdown-content .nested-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.nested-dropdown-content .nested-link:hover {
+  background-color: #f0f8ff;
+  color: #8700B8;
+  padding-left: 20px;
+}
+
+.nested-dropdown-content .nested-link i.left {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .custom-dropdown-content {
+    position: fixed;
+    top: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90vw;
+    max-width: 300px;
+  }
+  
+  .nested-dropdown-content {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85vw;
+    max-width: 280px;
+  }
+  
+  .custom-dropdown-content .dropdown-link,
+  .nested-dropdown-content .nested-link {
+    padding: 15px 20px;
+    font-size: 16px;
+  }
+}
+
+/* Enhanced hover effects */
+.nav-link.custom-dropdown:hover {
+  color: #8700B8;
+  background-color: rgba(135, 0, 184, 0.1);
+  border-radius: 4px;
+  padding: 20px 12px;
+}
+
+/* Divider for dropdown items */
+.custom-dropdown-content li:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.nested-dropdown-content li:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Active state for nested items */
+.nested-dropdown-item.active .nested-trigger {
+  background-color: #f5f5f5;
+  color: #8700B8;
+}
+
+/* Smooth transitions */
+.custom-dropdown-content,
+.nested-dropdown-content {
+  transition: all 0.2s ease;
+}
+
+/* Better visual hierarchy */
+.nested-dropdown-content {
+  margin-left: 2px;
+  border-left: 3px solid #8700B8;
+}

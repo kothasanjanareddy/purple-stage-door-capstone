@@ -1,0 +1,355 @@
+
+{
+    "view_admins_list": {
+      "description": "Display all admins stored in database",
+      "steps": [
+        "Navigate to the Admins page from header Manage Roles > Admins",
+        "Check if the list of admins is displayed"
+      ],
+      "expected_result": "All admins are shown with their image, name and email and role as admin or super-admin",
+      "status": "Passed"
+    },
+
+    "view_individual_adminProfile": {
+      "description": "Display individual Admins profile details in database",
+      "steps": [
+        "Navigate to the Admins page from header Manage Roles > Admins",
+        "Click on 'View' button in specific admins card from list"
+      ],
+      "expected_result": "Admin Details are shown including Email, Phone, Role Date of Birth, T-Shirt Size, Additional Information and Consents",
+      "status": "Passed"
+    },
+
+    "add_admin": {
+      "***note":"No role based access provided yet - so all admins can perform all actions for now - will be implemented soon",
+      "description": "Add a new admin",
+      "steps": [
+        "Click 'Add Admin' button under Admins Page",
+        "Fill in the form with valid data where name, email, role, phone, primary contact, date of birth and Tshirt size are mandatory fields",
+        "Click 'Add' button"
+      ],
+      "expected_result": "New admin appears in the list and notification Admin Updated Sucessfully displays",
+      "status": "Passed"
+    },
+
+    "add_admin_with_existing_email": {
+      "description": "Try adding a new admin with an email that already exists in the database",
+      "steps": [
+        "Navigate to the Admins page",
+        "Click 'Add Admin' button",
+        "Fill in the form with valid data but use an existing email",
+        "Click 'Add' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating the email already exists",
+      "status": "Passed"
+    },
+
+    "add_admin_with_invalid_email": {
+      "description": "Try adding a new admin with an invalid email format",
+      "steps": [
+        "Navigate to the Admins page",
+        "Click 'Add Admin' button",
+        "Fill in the form with an invalid email format (e.g., 'abcemail.com')",
+        "Click 'Save' or 'Submit' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating an invalid email format",
+      "status": "Passed"
+    },
+
+    "add_admin_with_invalid_phone": {
+      "description": "Add a new admin with invalid phone number formats",
+      "steps": [
+        "Click 'Add Admin' button",
+        "Fill in the form with valid data but use an invalid phone number format (e.g., '123', 'abcd', '1-4567')",
+        "Click 'Add' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "Add functionality will not be completed, and the user will be shown an appropriate error message for invalid phone number",
+      "status": "Passed"
+    },
+
+    "edit_admin": {
+      "description": "Edit an existing admin",
+      "steps": [
+        "Navigate to the Admins page",
+        "Click 'Edit Details' next to an existing Admin in Admins Profile Details",
+        "Update the Admins details (e.g., name, age)",
+        "Click 'Update' button",
+        "Verify that the edited details are updated in the list"
+      ],
+      "expected_result": "Admin details are updated successfully",
+      "status": "Passed"
+    },
+
+    "update_admin_with_existing_email": {
+      "description": "Try updating an admin with an email that already exists in the database",
+      "steps": [
+        "Navigate to the Admins page",
+        "Click 'Edit Details' next to an existing admin in Admin Profile",
+        "Update the email to one that already exists",
+        "Click 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating the email already exists",
+      "status": "Passed"
+    },
+
+    "update_admin_with_invalid_email": {
+      "description": "Try updating an admin with an invalid email format",
+      "steps": [
+        "Navigate to the Admins page",
+        "Click 'Edit Details' next to an existing admin in Admin Profile",
+        "Update the email with an invalid format (e.g., 'abc@gmailco')",
+        "Click 'Save' or 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "An error message is shown indicating an invalid email format",
+      "status": "Passed"
+    },
+
+    "update_admin_with_invalid_phone": {
+      "description": "Try updating an existing admin with an invalid phone number",
+      "steps": [
+        "Navigate to the admins page",
+        "Click 'Edit Details' next to an existing admin in admin Profile",
+        "Update the phone number to an invalid format (e.g., 'abc123', '000-0000', '12345678')",
+        "Click 'Save' or 'Update' button",
+        "An error message notification displayed"
+      ],
+      "expected_result": "Update functionality will not be completed, and the user will be shown an appropriate error message for invalid phone number",
+      "status": "Passed"
+    },
+
+    "delete_admin": {
+      "description": "Delete an existing admin",
+      "steps": [
+          "Navigate to the admins page from ManageRoles>admins",
+          "Click on 'View' button to go to specific admins' profile from the list",
+          "Click 'Delete' next to the selected admin",
+          "Confirm the deletion when prompted",
+          "Check that the admin is no longer listed",
+          "But if it's a super-admin and no other super-admin is there in the system, it won't be deleted provide the message atleast one super-admin should exist"
+      ],
+      "expected_result": "Admin is removed from the list",
+      "status": "Passed"
+    },
+
+    "export_admin_data": {
+      "description": "Export the list of all admins stored in database",
+      "steps": [
+          "Navigate to the Admins page from ManageRoles>Admins",
+          "Click on 'Export Data' button which displays a success notification and excel sheet is downloaded to local machine",
+          "The excel sheet includes Name, Email, Role, Phone, Date of Birth, Primary Contact, Date Joined, Tshirt size"
+      ],
+      "expected_result": "Excel Spreadsheet Available in Downloads Folder",
+      "status": "Passed"
+    },
+
+    "search_admin": {
+      "description": "Find an Admin by inputting name or email in search textbox",
+      "steps": [
+          "Navigate to the Admins page from ManageRoles>Admins",
+          "Input name or email of Admin in search textbox",
+          "The system automatically filters the admins and display the specific ones based on search fields"
+      ],
+      "expected_result": "The admin is displayed or No Admin Found message is displayed based on search keyword",
+      "status": "Passed"
+    },
+
+
+
+
+    
+  "_comment": { 
+    "Tests below are for admin profile management": 
+    "admins performing actions on volunteers, members, and their own profile"
+  },
+
+  "view_own_profile_admin": {
+    "description": "Admin views their own profile",
+    "steps": [
+      "Sign in as admin",
+      "Click on 'My STAR Profile' or navigate to profile page"
+    ],
+    "expected_result": "Admin profile details show correctly including Email, Phone, Role, and Permissions",
+    "status": "Passed",
+    "uc_reference": "UC10"
+  },
+
+  "update_own_profile_admin_success": {
+    "description": "Admin updates their own profile successfully",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to My STAR Profile",
+      "Click 'Edit Details'",
+      "Update any valid field (e.g., phone number)",
+      "Click 'Update'"
+    ],
+    "expected_result": "Profile updated successfully and notification displayed",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "view_all_volunteers": {
+    "description": "Admin views list of all volunteers",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Manage Roles > Volunteers"
+    ],
+    "expected_result": "All volunteers are displayed with their image, name, email, and primary contact",
+    "status": "Passed",
+    "uc_reference": "UC10"
+  },
+
+  "view_volunteer_profile": {
+    "description": "Admin views an individual volunteer profile",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Volunteers page",
+      "Click 'View' button on a volunteer card"
+    ],
+    "expected_result": "Volunteer details show correctly including Email, Phone, Date of Birth, T-Shirt Size, Additional Information, and Consents",
+    "status": "Passed",
+    "uc_reference": "UC10"
+  },
+
+  "add_volunteer_admin": {
+    "description": "Admin adds a new volunteer",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Volunteers page",
+      "Click 'Add Volunteer'",
+      "Fill in the form with valid data (mandatory fields: name, email, phone, primary contact, DOB, T-Shirt Size)",
+      "Click 'Add'"
+    ],
+    "expected_result": "New volunteer appears in the list and success notification displayed",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "edit_volunteer_admin": {
+    "description": "Admin edits an existing volunteer",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Volunteers page",
+      "Click 'Edit Details' for a volunteer",
+      "Update details (e.g., phone, name)",
+      "Click 'Update'"
+    ],
+    "expected_result": "Volunteer details updated successfully",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "delete_volunteer_admin": {
+    "description": "Admin deletes a volunteer",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Volunteers page",
+      "Click 'View' for a volunteer",
+      "Click 'Delete' and confirm"
+    ],
+    "expected_result": "Volunteer removed from the list and success notification displayed",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "update_volunteer_with_duplicate_email_admin": {
+    "description": "Admin tries updating a volunteer with an email already used by another volunteer",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Volunteers page",
+      "Click 'Edit Details' for a volunteer",
+      "Enter an email that exists for another volunteer",
+      "Click 'Update'"
+    ],
+    "expected_result": "Update blocked and error message displayed: 'Email already in use'",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "view_all_members": {
+    "description": "Admin views list of all members",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Manage Roles > Members"
+    ],
+    "expected_result": "All members are displayed with their name, email, phone, membership status",
+    "status": "Passed",
+    "uc_reference": "UC10"
+  },
+
+  "edit_member_admin": {
+    "description": "Admin edits an existing member",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Members page",
+      "Click 'Edit Details' for a member",
+      "Update details (e.g., phone, name)",
+      "Click 'Update'"
+    ],
+    "expected_result": "Member details updated successfully",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+
+  "delete_member_admin": {
+    "description": "Admin deletes a member",
+    "steps": [
+      "Sign in as admin",
+      "Navigate to Members page",
+      "Click 'View' for a member",
+      "Click 'Delete' and confirm"
+    ],
+    "expected_result": "Member removed from the list and success notification displayed",
+    "status": "Passed",
+    "uc_reference": "UC11"
+  },
+  
+  "admin_manage_attendance": {
+    "description": "Admin views and edits attendance records for members and volunteers",
+    "steps": [
+      "Navigate to the Sign In page from the header",
+      "Enter admin credentials: email 'admin@email.com' and password 'admin123'",
+      "Click on 'Sign In' button",
+      "After successful login, user is redirected to the dashboard or main admin area",
+      "Click on 'Manage Roles' and select 'Attendance Management' or navigate directly to '/attendance/manage'",
+      "View the list of attendance records submitted by members and volunteers",
+      "Confirm that the attendance table displays Event Name, User Name, Check-In Time, Check-Out Time, and Description fields",
+      "Click on an existing attendance record to edit it",
+      "Update details such as Check-In or Check-Out times or Description if needed",
+      "Click on 'Save' or 'Update Attendance' button to confirm changes",
+      "Verify that a success message 'Attendance updated successfully!' is displayed",
+      "Check that the updated values appear correctly in the attendance table"
+    ],
+    "expected_result": "Admin can view all attendance records submitted by members and volunteers, and can successfully edit and update any attendance record with confirmation message displayed.",
+    "status": "Passed"
+  
+  },
+  
+  "admin_view_delete_volunteer_hours": {
+    "description": "Admin views all volunteer hour records and deletes a selected entry",
+    "steps": [
+      "Navigate to the Sign In page",
+      "Enter admin credentials: email 'admin@email.com' and password 'admin123'",
+      "Click on 'Sign In' button",
+      "After successful login, user is redirected to the Admin Dashboard",
+      "Click on 'Manage Roles' or 'Volunteers' tab to open the list of volunteers",
+      "Select a volunteer profile to view",
+      "Scroll down to the 'Volunteer Hours' section",
+      "Verify that the volunteer hours table is visible with columns: Event, Hours, Date Added, and Action",
+      "Locate a specific record and click on the red 'Delete' button beside it",
+      "Confirm the delete action when prompted",
+      "Verify that a toast message 'Entry deleted successfully' appears and the record is removed from the table"
+    ],
+    "expected_result": "Admin can view and delete volunteer hour records from any volunteer profile but cannot add new volunteer hours.",
+    "status": "Passed"
+  }
+
+
+
+
+}
+  

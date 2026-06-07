@@ -1,0 +1,71 @@
+{
+"login_super_admin_events" : {
+    "description": "Login as Super Admin and manage events (create, update, delete)",
+    "steps": [
+      "Navigate to the Sign In page from the homepage",
+      "Input valid Super Admin email and password",
+      "Click on Sign In",
+      "Navigate to Admin Actions",
+      "Click 'Create Event'",
+      "Enter event title, location, date and time, description, event photo URL, and registration link",
+      "Submit the form",
+      "System displays success message: 'Event created successfully'",
+      "Click OK",
+      "System displays the newly created event",
+      "Click the pencil icon to edit the event",
+      "Update the event details",
+      "Submit the update",
+      "System displays success message: 'Event updated successfully'",
+      "Click OK",
+      "System displays the updated event",
+      "Click the trash icon to delete the event",
+      "System asks for confirmation: 'Are you sure you want to delete this event?'",
+      "Click OK",
+      "System displays success message: 'Event deleted successfully'"
+    ],
+    "expected_result": "Super Admin can create, update, and delete events using the pencil (edit) and trash (delete) icons, with success messages displayed at each step",
+    "status": "Passed"
+  },
+
+
+"login_member_volunteer_events": {
+    "description": "Login as Member or Volunteer and view events",
+    "steps": [
+      "Navigate to the Sign In page from the homepage",
+      "Input valid Member/Volunteer email and password",
+      "Click on Sign In",
+      "Click on the 'Events' heading to view events"
+    ],
+    "expected_result": "Members and Volunteers can view events but cannot create, edit, or delete any content. No action buttons (pencil or trash icons) or create buttons are available.",
+    "status": "Passed"
+  },
+
+  "login_admin_events": {
+    "description": "Login as Admin and manage events, with restricted access to Admin management",
+    "steps": [
+      "Navigate to the Sign In page from the homepage",
+      "Input valid Admin email and password",
+      "Click on Sign In",
+      "Navigate to Admin Actions",
+      "Navigate to Admin Actions > Events",
+      "Click 'Create Event' and enter event title, location, date and time, description, event photo URL, and registration link",
+      "Submit the form",
+      "System displays success message: 'Event created successfully'",
+      "Click OK",
+      "Click the pencil icon to edit the event",
+      "Update event details and submit",
+      "System displays success message: 'Event updated successfully'",
+      "Click OK",
+      "Click the trash icon to delete the event",
+      "System asks for confirmation: 'Are you sure you want to delete this event?'",
+      "Click OK",
+      "System displays success message: 'Event deleted successfully'",
+      "Navigate to Admin Actions",
+      "Verify that 'Manage Admins' is not accessible",
+      "Verify that 'Manage Volunteers' and 'Manage Members' are accessible"
+    ],
+    "expected_result": "Admin can fully create, update, and delete announcements and events, but cannot access 'Manage Admins'. Admin can access 'Manage Volunteers' and 'Manage Members'. All success messages display correctly at each step.",
+    "status": "Passed"
+  }
+
+}
